@@ -96,3 +96,13 @@ resources (`reports/karpathy-vibe-coding-to-agentic-engineering-report.md`). The
   no ad, no consent dialog, and the file lands in the corpus in the bulk-run format.
 - **Surprised us:** the video's own numbers disagree (two days "over $50,000" vs "around $2,000" vs "$1,800"), and the
   speaker works for the provider he switches to. A second memory should keep who is talking next to what they claim.
+
+## 2026-12-08 – Scott Jenson's desktop "working memory" talk
+- **What happened:** fetched the transcript of Jenson's KDE Akademy 2026 talk ("Are we really going to use the same
+  Desktop UX forever?", 41 min) with the fetch script on the first try, then wrote
+  `reports/scott-jenson-desktop-ux-forever-report.md` (6 searches, 2 pages opened, all 12 links checked).
+- **Decision + why:** framed the report around the history he cites (Lifestreams, WinFS, Nepomuk) and the insider
+  reasons those failed, because he says only "the hardware let them down" and doesn't explain why his version
+  would do better.
+- **Surprised us:** his "associative" prototype is close to Mnemosyne's own idea: clips that remember where and
+  when they came from. And someone has already built his spatial prototype as a real Linux desktop (Scottland).
