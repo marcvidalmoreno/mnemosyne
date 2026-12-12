@@ -1,6 +1,6 @@
 # Mnemosyne tasks
 
-<!-- Project task file, listed in the hub's registry (C:\Users\mvidalmoreno\Claude\TASKS.md, task P12).
+<!-- Project task file, listed in the hub's registry (~/Claude/TASKS.md, task P12).
      Codes: N1, N2… Format: `- [ ] **CODE - title** [High|Med|Low|?] - one line`. -->
 
 ## Active
